@@ -86,13 +86,19 @@ But Hexalyzer adds 2 additional columns:
 
 In the picture above you can see a total of 8 nodes, each separated by a dim horizontal line. Following a short description on individual lines:
 
-1 An UInt32 node which transforms `EF BE AD DE` into the real value `DEADBEEFh`. Also has some remark on it: "The magic id (DEADBEEF)"
-2 An untyped node, so no actual value present. As with typed nodes, you're allowed to take notes on untyped ones too.
-3 Another UInt32 `00000400h` with a remark.
-4 Some big untyped node of length 116.
-5 An ASCII string "Some totally random string", with length prefix (`0000001B`) and it's Null-terminator.
-6 More untyped data
-7 An UNICODE string with same string as with line 5 (note that I've assumed negative lengths with unicode strings, this is caused by the "needs" for this tool :wink: ).
-8 More untyped data following (up until end of file).
+1. An UInt32 node which transforms `EF BE AD DE` into the real value `DEADBEEFh`. Also has some remark on it: "The magic id (DEADBEEF)"
+2. An untyped node, so no actual value present. As with typed nodes, you're allowed to take notes on untyped ones too.
+
+3. Another UInt32 `00000400h` with a remark.
+
+4. Some big untyped node of length 116.
+
+5. An ASCII string "Some totally random string", with length prefix (`0000001B`) and it's Null-terminator.
+
+6. More untyped data
+
+7. An UNICODE string with same string as with line 5 (note that I've assumed negative lengths with unicode strings, this is caused by the "needs" for this tool :wink: ).
+
+8. More untyped data following (up until end of file).
 
 As you might have noticed already, the toolbar and most menu items are grayed out, rendered inaccessible. This is because the tool lacks a hint on where to add "stuff". Just left-click into any part of either the hex or ascii column to set a caret, this will enable edit mode. Besides clicking, caret can also be moved using your cursor keys, even special combinations like [Ctrl + Home] are handled as usual. Moving the caret around is somewhat intelligent, allowing you to navigate around without even touching your mouse again :grinning: If you, for example, reached the end of one node, navigating to the left again will automatically take you to the start of the node following, and vice versa. Might be a bit disturbing at first, but you will get to it quite fast, promised :grin: 
