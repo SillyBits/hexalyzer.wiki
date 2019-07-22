@@ -56,14 +56,14 @@ Before we dig into details, following a short overview on the toolbar (with keyb
 
 * Views:
 
-	![View-Values](https://github.com/SillyBits/hexalyzer/blob/master/Hexalyzer/Resources/icons8/Toolbar.View.ValuePreview.png) - Toggles [[Values preview|View-ValuesPreview]] panel on/off
+	![View-Values](https://github.com/SillyBits/hexalyzer/blob/master/Hexalyzer/Resources/icons8/Toolbar.View.ValuePreview.png) - Toggles [[Value preview|Views#value-preview]] panel on/off
 
-	![View-DBInfo](https://github.com/SillyBits/hexalyzer/blob/master/Hexalyzer/Resources/Toolbar.View.DataBufferInfo.png) - Toggles [[Data buffer info|View-DataBufferInfo]] panel on/off
+	![View-DBInfo](https://github.com/SillyBits/hexalyzer/blob/master/Hexalyzer/Resources/Toolbar.View.DataBufferInfo.png) - Toggles [[Data buffer info|Views#data-buffer-info]] panel on/off
 
 
 * Tools:
 
-	![Tool-Analyze](https://github.com/SillyBits/hexalyzer/blob/master/Hexalyzer/Resources/icons8/Toolbar.Tool.Analyze.png) - Toggles [[Background analyzer|Tool-BackgroundAnalyzer]] on/off
+	![Tool-Analyze](https://github.com/SillyBits/hexalyzer/blob/master/Hexalyzer/Resources/icons8/Toolbar.Tool.Analyze.png) - Toggles [[Background analyzer|Tools#background-analyzer]] on/off
 
 ***
 
