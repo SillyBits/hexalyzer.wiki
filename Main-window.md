@@ -84,7 +84,9 @@ But Hexalyzer adds 2 additional columns:
 * *Value* to show the 'transformed value' of the node based on its type.
 * *Remark* to allow for taking notes for each individual node.
 
-In the picture above you can see a total of 8 nodes, each separated by a dim horizontal line. Following a short description on individual lines:
+In the picture above you can see a total of 8 nodes, each separated by a dim horizontal line. You might have noticed already some offsets are drawn using a darkish green color, those are offets which have a typed node assigned whereas black offsets still lack some type assignment.
+
+Following a short description on individual lines:
 
 1. An UInt32 node which transforms `EF BE AD DE` into the real value `DEADBEEFh`. Also has some remark on it: "The magic id (DEADBEEF)"
 2. An untyped node, so no actual value present. As with typed nodes, you're allowed to take notes on untyped ones too.
